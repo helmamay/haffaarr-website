@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Haffaarr Studios, the studio portfolio of Paul Kowalchuk. Sculpture, ceramics, textiles and mixed media.">
+<title>The Usual Suspects | Haffaarr Studios</title>
+<style>
+:root{color-scheme:light;--paper:#fbf6ee;--ink:#251e19;--accent:#a92726;--line:#d6c7b8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+header,main,footer{width:min(90%,76rem);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;text-decoration:none}
+nav{display:flex;gap:1.5rem}
+.hero{display:grid;grid-template-columns:1.16fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:center;padding:clamp(2rem,6vw,5rem) 0}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1;letter-spacing:-.05em;margin:0}
+h1{font-size:clamp(3.6rem,8.8vw,8rem)}
+h2{font-size:clamp(2.4rem,5vw,4.6rem)}
+.kicker{font-size:.8rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.intro{max-width:30ch;font-size:1.15rem;margin:1.4rem 0}
+.cta{display:inline-block;background:var(--accent);color:white;padding:.65rem 1rem;text-decoration:none}
+figure{margin:0}
+figcaption{font-weight:650;margin-top:.55rem}
+img{display:block;width:100%;height:auto}
+.hero figure{max-width:29rem;justify-self:end}
+section + section{border-top:1px solid var(--line)}
+#work,#about{padding:3.5rem 0}
+#work p,#about p{max-width:52ch}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:2rem}
+footer{padding:1.4rem 0;border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:680px){.hero{grid-template-columns:1fr}.hero figure{justify-self:start}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="#home">Haffaarr Studios</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a></nav></header>
+<main id="home">
+<section class="hero" aria-labelledby="hero-title">
+<div><p class="kicker">Featured collection</p>
+<h1 id="hero-title">The Usual Suspects</h1>
+<p class="intro">Small wax sculptures with wide eyes, bright color, and expressions all their own.</p>
+<a class="cta" href="#work">View the collection</a></div>
+<figure><img src="you-first.webp" width="1146" height="1373" alt="Two glossy red coiled figures with wide eyes on blue and pale green bases"><figcaption>You First</figcaption></figure>
+</section>
+<section id="work" aria-labelledby="work-title">
+<h2 id="work-title">Wax sculptures</h2>
+<p>Glossy red coils, bright blue folds, and pale green faces. A closer look at <i>The Usual Suspects</i>.</p>
+<div class="gallery"><figure><img src="you-first.webp" width="1146" height="1373" alt="Two glossy red coiled figures with wide eyes on blue and pale green bases" loading="lazy"><figcaption>You First</figcaption></figure><figure><img src="i-can-explain.webp" width="1115" height="1410" alt="Two vivid blue figures, one round and spotted and one made of folded ribbons" loading="lazy"><figcaption>I Can Explain</figcaption></figure><figure><img src="i-meant-to-wear-this.webp" width="1086" height="1448" alt="Pale green face framed by green folds and bright red dots" loading="lazy"><figcaption>I Meant to Wear This</figcaption></figure><figure><img src="act-natural.webp" width="1115" height="1411" alt="Tall and short glossy red figures with peach and purple eyes on blue bases" loading="lazy"><figcaption>Act Natural</figcaption></figure><figure><img src="are-you-getting-this.webp" width="1086" height="1448" alt="Two pink faces with white antennae connected by a blue frame" loading="lazy"><figcaption>Are You Getting This?</figcaption></figure><figure><img src="one-step-at-a-time.webp" width="1086" height="1448" alt="Peach stepped figure with a red accent on a blue arch" loading="lazy"><figcaption>One Step at a Time</figcaption></figure></div>
+</section>
+<section id="about" aria-labelledby="about-title">
+<h2 id="about-title">About the studio</h2>
+<p>Haffaarr Studios is the creative portfolio of Paul Kowalchuk, an artist working across sculpture, ceramics, textiles, and mixed media in West Milford, New Jersey.</p>
+</section>
+</main>
+<footer>Haffaarr Studios · Paul Kowalchuk</footer>
+</body>
+</html>
