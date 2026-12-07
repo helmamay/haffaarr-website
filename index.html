@@ -6,13 +6,13 @@
 <meta name="description" content="Haffaarr Studios, the studio portfolio of Paul Kowalchuk. Sculpture, ceramics, textiles and mixed media.">
 <title>The Usual Suspects | Haffaarr Studios</title>
 <style>
-:root{color-scheme:light;--paper:#91eeeb;--ink:#101b1b;--accent:#174e50;--line:#65b9b7}
+:root{color-scheme:light;--paper:#f0f8f7;--header:#91eeeb;--ink:#101b1b;--accent:#174e50;--line:#cbdedc}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
 a{color:inherit;text-underline-offset:.25em}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
-header,main,footer{width:min(90%,76rem);margin:auto}
-header{display:flex;flex-direction:column;align-items:center;gap:1.2rem;padding:clamp(1.5rem,4vw,3.5rem) 0 1rem;border-bottom:1px solid var(--line)}
+main,footer{width:min(90%,76rem);margin:auto}
+header{width:100%;background:var(--header);padding-inline:max(5%,calc((100% - 76rem)/2));display:flex;flex-direction:column;align-items:center;gap:1.2rem;padding-block:clamp(1.5rem,4vw,3.5rem) 1rem;border-bottom:1px solid var(--line)}
 .brand{display:block;width:100%;text-decoration:none;color:#101b1b}
 .brand svg{display:block;width:100%;height:auto;overflow:visible}
 nav{display:flex;gap:1.5rem;justify-content:center}
@@ -26,6 +26,7 @@ h2{font-size:clamp(2.4rem,5vw,4.6rem)}
 figure{margin:0}
 figcaption{font-weight:650;margin-top:.55rem}
 img{display:block;width:100%;height:auto}
+figure img{border:1px solid #303535;background:#fff}
 .hero figure{max-width:29rem;justify-self:end}
 section + section{border-top:1px solid var(--line)}
 #work,#about{padding:3.5rem 0}
