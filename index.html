@@ -6,14 +6,14 @@
 <meta name="description" content="Haffaarr Studios, the studio portfolio of Paul Kowalchuk. Sculpture, ceramics, textiles and mixed media.">
 <title>The Usual Suspects | Haffaarr Studios</title>
 <style>
-:root{color-scheme:light;--paper:#f0f8f7;--header:#91eeeb;--ink:#101b1b;--accent:#174e50;--line:#cbdedc}
+:root{color-scheme:light;--paper:#F8F6F0;--header:#EAE5DB;--ink:#292826;--accent:#62594D;--line:#A59B8B}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
 a{color:inherit;text-underline-offset:.25em}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
 main,footer{width:min(90%,76rem);margin:auto}
-header{width:100%;background:var(--header);padding-inline:max(5%,calc((100% - 76rem)/2));display:flex;flex-direction:column;align-items:center;gap:1.2rem;padding-block:clamp(1.5rem,4vw,3.5rem) 1rem;border-bottom:3px solid #303535}
-.brand{display:block;width:100%;text-decoration:none;color:#101b1b}
+header{width:100%;background:var(--header);padding-inline:max(5%,calc((100% - 76rem)/2));display:flex;flex-direction:column;align-items:center;gap:1.2rem;padding-block:clamp(1.5rem,4vw,3.5rem) 1rem;border-bottom:0}
+.brand{display:block;width:100%;text-decoration:none;color:var(--ink)}
 .brand svg{display:block;width:100%;height:auto;overflow:visible}
 nav{display:flex;gap:1.5rem;justify-content:center}
 .hero{display:grid;grid-template-columns:1.16fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:center;padding:clamp(2rem,6vw,5rem) 0}
@@ -26,15 +26,15 @@ h2{font-size:clamp(2.4rem,5vw,4.6rem)}
 figure{margin:0}
 figcaption{font-weight:650;margin-top:.55rem}
 img{display:block;width:100%;height:auto}
-figure img{border:5px solid #303535;background:#fff}
+figure img{border:0;background:#fff}
 .hero figure{max-width:29rem;justify-self:end}
 section + section{border-top:1px solid var(--line)}
 #work,#about{padding:3.5rem 0}
 #work p,#about p{max-width:52ch}
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:2rem}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,3vw,2.5rem);margin-top:2.5rem}
 .gallery img{aspect-ratio:3/4;object-fit:contain;background:#fff}
 footer{padding:1.4rem 0;border-top:1px solid var(--line);font-size:.9rem}
-@media(max-width:680px){.hero{grid-template-columns:1fr}.hero figure{justify-self:start}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}}
+@media(max-width:680px){.hero{grid-template-columns:1fr}.hero figure{justify-self:start}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}}
 </style>
 </head>
 <body>
