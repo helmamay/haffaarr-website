@@ -6,15 +6,16 @@
 <meta name="description" content="Haffaarr Studios, the studio portfolio of Paul Kowalchuk. Sculpture, ceramics, textiles and mixed media.">
 <title>The Usual Suspects | Haffaarr Studios</title>
 <style>
-:root{color-scheme:light;--paper:#fbf6ee;--ink:#251e19;--accent:#a92726;--line:#d6c7b8}
+:root{color-scheme:light;--paper:#91eeeb;--ink:#101b1b;--accent:#174e50;--line:#65b9b7}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
 a{color:inherit;text-underline-offset:.25em}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
 header,main,footer{width:min(90%,76rem);margin:auto}
-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.4rem 0;border-bottom:1px solid var(--line)}
-.brand{font-weight:800;text-decoration:none}
-nav{display:flex;gap:1.5rem}
+header{display:flex;flex-direction:column;align-items:center;gap:1.2rem;padding:clamp(1.5rem,4vw,3.5rem) 0 1rem;border-bottom:1px solid var(--line)}
+.brand{display:block;width:100%;text-decoration:none;color:#101b1b}
+.brand svg{display:block;width:100%;height:auto;overflow:visible}
+nav{display:flex;gap:1.5rem;justify-content:center}
 .hero{display:grid;grid-template-columns:1.16fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:center;padding:clamp(2rem,6vw,5rem) 0}
 h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1;letter-spacing:-.05em;margin:0}
 h1{font-size:clamp(3.6rem,8.8vw,8rem)}
@@ -36,7 +37,7 @@ footer{padding:1.4rem 0;border-top:1px solid var(--line);font-size:.9rem}
 </style>
 </head>
 <body>
-<header><a class="brand" href="#home">Haffaarr Studios</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a></nav></header>
+<header><a class="brand" href="#home" aria-label="Haffaarr Studios"><svg viewBox="0 0 1000 230" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><text x="500" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="108" textLength="940" lengthAdjust="spacing" fill="currentColor">HAFFAARR</text><g fill="currentColor"><text x="500" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="53" textLength="465" lengthAdjust="spacing">STUDIOS</text><path d="M40 172 H220 M780 172 H960" stroke="currentColor" stroke-width="3" fill="none"/></g></svg></a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a></nav></header>
 <main id="home">
 <section class="hero" aria-labelledby="hero-title">
 <div><p class="kicker">Featured collection</p>
